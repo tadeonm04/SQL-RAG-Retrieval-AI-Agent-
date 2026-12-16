@@ -1,0 +1,11 @@
+# Ignore virtual environments and .env (the API key must be stored in Cloud Run secrets).
+venv/
+.env
+
+# Ignore locally generated audit databases,
+# para que Cloud Run inicie con un Checkpointer limpio.
+agent_audit_history.sqlite
+
+# IMPORTANT EXCEPTION: NEVER ignore the chroma_db directory or the primary SQL database.
+# Otherwise, the container will be deployed without data.
+# Ensure that chroma_db/ and your_database.db are NOT listed in .gitignore.

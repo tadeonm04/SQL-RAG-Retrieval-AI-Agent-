@@ -1,0 +1,17 @@
+# Ignore virtual environments (Docker installs its own dependencies).
+venv/
+env/
+.venv/
+
+# Ignore Python temporary files.
+__pycache__/
+*.pyc
+
+# Ignore secret environment variables (configure them directly in the cloud).
+.env
+
+# Ignore the local machine's chat history.
+agent_audit_history.sqlite
+
+# Ignore version-control files.
+.git/
